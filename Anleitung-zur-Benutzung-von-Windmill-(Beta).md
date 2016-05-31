@@ -51,7 +51,9 @@ Wenn eine Fehlermeldung auftreten sollte, dann blinkt das o.g. Konsolenicon rot 
 
 Generell ist es eine gute Idee, den Startup-Cache zu sperren, da sonst ggf. zukuenftige Aenderungen an bestimmten JavaScript-Modulen nicht uebernommen werden, da die gecachte Datei geladen wird. Um das zu sperren, muss folgende Datei:
 
-```C:/Users/Username/AppData/Local/Windmill/windmill/Profiles/Profilname/startupCache/startupCache.4.little```
+```
+C:/Users/Username/AppData/Local/Windmill/windmill/Profiles/Profilname/startupCache/startupCache.4.little
+```
 
 falls vorhanden geloescht werden. Anschliessend (auch wenn keine solche Datei vorhanden ist) sollte eine leere Datei mit dem Namen "startupCache.4.little" erstellt und auf schreibgeschuetzt gesetzt werden.
 
